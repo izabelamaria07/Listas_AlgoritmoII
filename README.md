@@ -1,7 +1,7 @@
 
 # Listas de Exercícios
 
-**Nome:** Isabela Maria Almeida de Andrade de Guimarães
+**Nome:** Izabela Maria Almeida de Andrade de Guimarães
 
 **Curso:** Engenharia de Computação
 
